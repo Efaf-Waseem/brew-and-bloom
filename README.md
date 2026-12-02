@@ -24,4 +24,4 @@ A responsive website for a small cafe in Lahore, built with HTML and CSS.
 
 ## Author
 Ifaf | Frontend and full stack developer
-LinkedIn: add-your-link-here
+LinkedIn: https://www.linkedin.com/in/ifaf-waseem
