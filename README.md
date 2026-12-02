@@ -2,7 +2,7 @@
 
 A responsive website for a small cafe in Lahore, built with HTML and CSS.
 
-**Live site:** https://brew-and-bloom.vercel.app
+**Live site:** https://brew-and-bloom-nu.vercel.app/
 
 ![Brew & Bloom homepage](screenshots/home.png)
 
